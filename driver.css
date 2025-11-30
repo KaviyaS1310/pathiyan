@@ -1,0 +1,155 @@
+
+/* Reset default margin and padding */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; /* Align items to the top */
+  min-height: 100vh;
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  padding: 20px;
+}
+
+/* Container */
+.container {
+  width: 100%; /* Full width */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Search Bar Styling */
+.search-bar-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top:40px;
+  margin-bottom: 40px; /* Increased margin to add space below the search bar */
+}
+
+.search-bar {
+  width: 60%;
+  padding: 12px;
+  font-size: 18px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  transition: width 0.3s ease, border-color 0.3s ease;
+}
+
+.search-bar:focus {
+  width: 70%;
+  outline: none;
+  border-color: #0072ff;
+}
+
+/* Cards Container */
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 cards per row */
+  gap: 20px; /* Equal spacing between cards */
+  width: 100%;
+  padding: 10px; /* Add padding to the container for better spacing */
+  margin-top:20px;
+}
+
+/* Individual Cards */
+.card {
+  background: white;
+  padding: 15px; /* Reduced padding */
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+/* Hospital Icon */
+.hospital-icon {
+  font-size: 1.5rem; /* Reduced icon size */
+  color: #007bff;
+  margin-bottom: 8px; /* Reduced margin */
+}
+
+/* Hospital Name */
+h3 {
+  font-size: 1.1rem; /* Reduced font size */
+  font-weight: 600;
+  margin: 8px 0; /* Reduced margin */
+  color: #333;
+}
+
+/* Rating Stars */
+.rating {
+  color: #ffc107;
+  margin-bottom: 8px; /* Reduced margin */
+  font-size: 0.8rem; /* Reduced star size */
+}
+
+/* Details Section */
+.details {
+  text-align: left;
+  margin: 8px 0; /* Reduced margin */
+  color: #555;
+  font-size: 0.8rem; /* Reduced font size */
+}
+
+.details p {
+  margin: 4px 0; /* Reduced margin */
+}
+
+.details i {
+  margin-right: 6px; /* Reduced icon margin */
+  color: #007bff;
+  font-size: 0.9rem; /* Reduced icon size */
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px; /* Reduced margin */
+}
+
+.buttons button {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 6px 12px; /* Reduced padding */
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  font-size: 0.8rem; /* Reduced font size */
+}
+
+.buttons button:hover {
+  background: #0056b3;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .cards-container {
+    grid-template-columns: repeat(3, 1fr); /* 3 cards per row on smaller screens */
+  }
+}
+
+@media (max-width: 768px) {
+  .cards-container {
+    grid-template-columns: repeat(2, 1fr); /* 2 cards per row on mobile */
+  }
+}
+
+@media (max-width: 480px) {
+  .cards-container {
+    grid-template-columns: 1fr; /* 1 card per row on very small screens */
+  }
+}

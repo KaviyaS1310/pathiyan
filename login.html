@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div class="login-card">
+        <div class="image-container">
+            <img src="pathiyan.jpg" alt="Ambulance">
+        </div>
+        <div class="login-content">
+            <h2>Login</h2>
+            <form id="loginForm">
+                <label for="role">Login As</label>
+                <select id="role" required>
+                    <option value="">Select Role</option>
+                    <option value="driver">Driver</option>
+                    <option value="admin">Hospital Admin</option>
+                    <option value="police">Traffic Authorities</option>
+                </select>
+
+                <label for="username">Username</label>
+                <input type="text" id="username" placeholder="Enter Username" required>
+                
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Enter Password" required>
+                
+                <button type="submit">Login</button>
+            </form>
+
+            <p>Don't have an account? <a href="registration.html">Register here</a></p>
+        </div>
+    </div>
+
+    <script src="login.js"></script>
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hospital Admin Dashboard</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to right, #00c6ff, #0072ff);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    .taskbar {
+      background-color: #007bff;
+      color: white;
+      padding: 10px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+      z-index: 1000;
+    }
+
+    .taskbar a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 18px;
+    }
+
+    .taskbar a:hover {
+      text-decoration: underline;
+    }
+
+    .profile-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .profile-icon img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .content {
+      margin-top: 60px;
+      padding: 20px;
+      width: 100%;
+    }
+
+    .dashboard-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 20px;
+      width: 100%;
+    }
+
+    .dashboard {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      width: 100%;
+      max-width: 400px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      transition: transform 0.3s ease-in-out, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    .map-container {
+      flex: 1;
+      min-width: 300px;
+      height: 500px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      position: relative;
+    }
+
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      border-radius: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="taskbar">
+    <div>
+      <a href="#home">Home</a>
+      <a href="#contact">Contact Us</a>
+      <a href="upd hos.html">Update</a>
+      <a href="#help">Help</a>
+    </div>
+    <!-- CLICKABLE PROFILE ICON -->
+    <a href="profile.html" class="profile-icon">
+      <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Profile">
+    </a>
+  </div>
+
+  <div class="content">
+    <h1>Hospital Admin Dashboard</h1>
+    <div class="dashboard-container">
+      <div class="dashboard">
+        <div class="card"><h3>Doctors Available</h3><p>15</p></div>
+        <div class="card"><h3>Beds Available</h3><p>25</p></div>
+        <div class="card"><h3>Ambulance 1</h3><p>ETA: 5 min | Dist: 3 km</p></div>
+        <div class="card"><h3>Ambulance 2</h3><p>ETA: 10 min | Dist: 6 km</p></div>
+      </div>
+      <div class="map-container">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3503.869314979036!2d77.2122153150815!3d28.57008298244098!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce2c5b5a7c5a1%3A0x9b5b5b5b5b5b5b5b!2sHospital!5e0!3m2!1sen!2sin!4v1629999999999!5m2!1sen!2sin"
+          allowfullscreen="" loading="lazy"> 
+        </iframe>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
